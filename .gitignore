@@ -1,0 +1,16 @@
+# virtual env
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# vector db folders
+chroma_db/
+chroma_db_tickets/
+
+# mac
+.DS_Store
+
+# data (optional)
+*.csv
